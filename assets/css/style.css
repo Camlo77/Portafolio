@@ -1,5 +1,19 @@
+/* body */
 body {
-  font-family: "Raleway", sans-serif;
+  font-family: 'DM Sans', sans-serif;
+}
+
+
+/* Titles */
+h1, h2, h3{
+    font-family: 'Syne', sans-serif;
+}
+
+/* Navbar Section */
+nav h1{
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 3rem;
 }
 
 /* Hero Section */
