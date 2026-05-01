@@ -1,19 +1,31 @@
 /* body */
 body {
-  font-family: 'DM Sans', sans-serif;
+  font-family: "DM Sans", sans-serif;
+  background-color: #faf7f2;
 }
 
-
 /* Titles */
-h1, h2, h3{
-    font-family: 'Syne', sans-serif;
+h1,
+h2,
+h3 {
+  font-family: "Syne", sans-serif;
 }
 
 /* Navbar Section */
-nav h1{
-    font-family: 'Syne', sans-serif;
-    font-weight: 700;
-    font-size: 3rem;
+nav {
+  background-color: #1a1a1a;
+}
+nav h1 {
+  font-family: "Syne", sans-serif;
+  font-weight: 700;
+  font-size: 3rem;
+  color: #faf7f2;
+}
+nav .nav-link {
+  color: #faf7f2;
+}
+nav .nav-link:hover {
+  color: #c4714f;
 }
 
 /* Hero Section */
@@ -27,11 +39,13 @@ nav h1{
 
 /* Mis trabajos */
 
-#Mis-trabajos .image-top {
+#Mis-trabajos {
+  background-color: #c4714f;
+}
+#Mis-trabajos .card-image-top {
   height: 250px;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
+  object-fit: cover;
+  object-position: top;
 }
 
 /* Contacto */
@@ -46,8 +60,12 @@ nav h1{
     font-weight: 400;
   }
 
-  .navbar-brand{
+  .navbar-brand {
     width: 100px;
   }
-
+}
+/* Footer */
+footer {
+  background-color: #1a1a1a;
+  color: #faf7f2;
 }
